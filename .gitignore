@@ -1,0 +1,28 @@
+# MPLAB X
+nbproject/private/
+build/
+dist/
+debug/
+.production/
+
+# Compilación
+*.o
+*.d
+*.obj
+*.elf
+*.hex
+*.map
+*.lst
+*.cof
+*.sym
+
+# Proteus
+*.pdsprj.*
+*.pdsbak*
+Project Backups/
+nbproject/private/
+
+# PDFs
+*.pdf
+
+
